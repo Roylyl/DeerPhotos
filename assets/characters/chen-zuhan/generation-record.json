@@ -1,0 +1,44 @@
+{
+  "request": "鱼要咬住钩。",
+  "person": {
+    "id": "chen-zuhan",
+    "canonical_name": "陈祖涵",
+    "reference_height_cm": 165
+  },
+  "original": "陈祖涵.jpg",
+  "identity_input": "identity-square-v2.png",
+  "identity": "identity-square-v3.png",
+  "identity_prompt": "identity-square-v3.prompt.txt",
+  "reference": "turnaround-v2.png",
+  "additional_reference": "identity-square-v3.png",
+  "output": "turnaround-v3.png",
+  "prompt": "turnaround-v3.prompt.txt",
+  "version": "4.0.0",
+  "generated_at": "2026-12-19",
+  "source": "AI生成",
+  "tool": "image_gen",
+  "notes": "v3为默认站姿。小蓝鱼咬住鱼线末端的钩子，胸前的鱼形刺绣保持不变。四视图从左至右为正面、朝左侧面、朝右侧面和背面，侧背面按造型补全。",
+  "previous_versions": [
+    {
+      "request": "将3位新角色的原图处理成纯色背景、去水印，再制作各个视图。",
+      "identity": "identity-square-v1.png",
+      "identity_prompt": "identity-square-v1.prompt.txt",
+      "reference": "identity-square-v1.png",
+      "output": "turnaround-v1.png",
+      "prompt": "turnaround-v1.prompt.txt",
+      "repair_prompt": "turnaround-v1.repair.prompt.txt",
+      "notes": "右手持竿，左手竖拇指。四视图依次为正面、朝左侧面、朝右侧面和背面。初始提示词的侧面远近手次序有误，成图以朝左时左手靠近镜头、朝右时右手靠近镜头为准。修正了朝右视图中被遮住的竿身。小鱼和提篮见单人标准图。"
+    },
+    {
+      "request": "将陈祖涵改为站姿，衣服上加入鱼的元素。",
+      "identity_input": "identity-square-v1.png",
+      "identity": "identity-square-v2.png",
+      "identity_prompt": "identity-square-v2.prompt.txt",
+      "reference": "identity-square-v2.png",
+      "output": "turnaround-v2.png",
+      "prompt": "turnaround-v2.prompt.txt",
+      "notes": "默认使用站姿v2，移除石凳。外套左胸口袋增加蓝白橙小鱼刺绣与两颗气泡，地面小蓝鱼和提篮仅保留在单人图中。"
+    }
+  ],
+  "identity_repair_prompt": "identity-square-v3.repair.prompt.txt"
+}

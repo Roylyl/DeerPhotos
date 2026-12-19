@@ -1,6 +1,6 @@
 # 多角度参考与身高
 
-每位角色都有1张白底全身4视图，共11张参考板、44个角度视图。全部使用内置image_gen从原始角色图生成，实际提示词保存在图片旁的`turnaround-v1.prompt.txt`。
+14位角色各有1张白底全身四视图，共14张参考板、56个角度。参考板由内置`image_gen`根据原图或白底单人标准图生成。每张图旁都附有对应的`.prompt.txt`提示词。
 
 每张图从左到右依次为正面、朝画面左的侧面、朝画面右的侧面、背面。四个身体是同一个角色的四个角度，不是四人合照。
 
@@ -11,9 +11,12 @@
 | 185cm | 戴而 |
 | 180cm | 魏子奇、夏炜城 |
 | 175cm | 李彦臻、罗宇伦、彭鹏、唐博釜、唐胤鑫、詹绍源 |
+| 170cm | 邓宇航 |
+| 165cm | 陈祖涵 |
 | 160cm | 涂腾辉、黎健毓 |
+| 不设身高 | 吴子轩 |
 
-这些是用户指定的场景构图基准。相近镜头距离、同一地面上按185:180:175:160安排；鹿角等突出附属物不计入身高。保持胖瘦和肢体比例，远近、坐姿、台阶等造成的视觉高度变化按实际场景处理。
+同一地面、相近镜头距离下，站立成员按用户设定的185:180:175:170:165:160安排，鹿角等突出附属物不计入身高。保留每个人的体型，按远近、姿势和台阶高度调整。吴子轩没有固定身高，参考宝宝与学步车的比例。
 
 ## 使用方式
 
@@ -90,8 +93,33 @@
 [原始定稿](../assets/characters/dai-er/戴而.png) · [生成提示词](../assets/characters/dai-er/turnaround-v1.prompt.txt) · [视角修正提示词](../assets/characters/dai-er/turnaround-v1.repair.prompt.txt)
 
 保留酒红色短袖、深灰长裤、波浪发箍、小圆耳钉和裸露橙色鹅蹼。体型为微胖结实的男性，有适量胸肌与臂肌。按用户要求，四视图保留右手书册、左腰皮袋和骰子挂饰，不因标准化移除；远侧道具可被身体自然遮挡。侧背面为生成补全，细节冲突时优先遵从原始定稿。
+
+### 邓宇航·170cm
+
+![邓宇航的白底全身四视图](../assets/characters/deng-yuhang/turnaround-v1.png)
+
+[原始参考](../assets/characters/deng-yuhang/邓宇航.jpg) · [单人标准图](../assets/characters/deng-yuhang/identity-square-v1.png) · [单人图提示词](../assets/characters/deng-yuhang/identity-square-v1.prompt.txt) · [四视图提示词](../assets/characters/deng-yuhang/turnaround-v1.prompt.txt)
+
+以站姿展示银色面甲、发光眼、眼镜、机械手臂和分节手指。吊坠垂在白色T恤前，背面只露出绕颈的项链。
+
+### 陈祖涵·165cm
+
+![陈祖涵的白底站姿四视图](../assets/characters/chen-zuhan/turnaround-v3.png)
+
+[原始参考](../assets/characters/chen-zuhan/陈祖涵.jpg) · [单人标准图](../assets/characters/chen-zuhan/identity-square-v3.png) · [单人图提示词](../assets/characters/chen-zuhan/identity-square-v3.prompt.txt) · [鱼嘴修正提示词](../assets/characters/chen-zuhan/identity-square-v3.repair.prompt.txt) · [四视图提示词](../assets/characters/chen-zuhan/turnaround-v3.prompt.txt)
+
+默认使用v3站姿，蓝灰外套左胸口袋上绣着一条蓝背、白肚、橙尾的小鱼和两颗气泡。右手握竿，左手竖拇指。鱼线末端的小蓝鱼咬住弯钩，尾巴朝下，棕色提篮放在单人图的地面上。原图与v1为坐姿，v2是调整鱼钩前的站姿，均仅供追溯。
+
+### 吴子轩·不设身高
+
+![吴子轩的白底全身四视图](../assets/characters/wu-zixuan/turnaround-v1.png)
+
+[原始参考](../assets/characters/wu-zixuan/吴子轩.jpg) · [单人标准图](../assets/characters/wu-zixuan/identity-square-v1.png) · [单人图提示词](../assets/characters/wu-zixuan/identity-square-v1.prompt.txt) · [四视图提示词](../assets/characters/wu-zixuan/turnaround-v1.prompt.txt)
+
+宝宝与学步车一起转动。保留黑卷发、黑框圆眼镜、圆环奶嘴和黑色短袖。背面由学步车靠背自然遮住身体。
+
 ## 单人白底标准图
 
-每位角色另有identity-square-v1.png，统一为1:1白底无水印单人图；使用preferred_identity_reference读取。原始图保留，标准图不覆盖原始身份来源。单图各自充分展示，多人图按185:180:175:160安排，不按不同文件的像素高度比较人物。
+每位角色均有1:1白底无水印单人标准图，通过`preferred_identity_reference`读取当前版本。原图另行保留。单人图各自独立构图，不能按图片中的像素高度比较身高。
 
 涂腾辉已按用户要求补成全身，并参考彭鹏的结实程度调整体型；最新四视图为turnaround-v2.png，旧版保留。

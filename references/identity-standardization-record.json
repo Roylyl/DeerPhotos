@@ -1,7 +1,7 @@
 {
-  "request": "全部单张原图标准化为白底、去水印、1:1；单图各自充满画面，保持自身比例，多人生成时按参考身高安排；涂腾辉全身，身型参考彭鹏，不要太瘦。",
-  "date": "2026-10-27",
-  "version": "3.0.0",
+  "request": "追加邓宇航、陈祖涵、吴子轩的白底无水印单人标准图和四视图，保留原图。陈祖涵改用站姿，衣服加入小鱼图案，并让小蓝鱼咬住钩。",
+  "date": "2026-12-19",
+  "version": "4.0.0",
   "source": "AI生成",
   "tool": "image_gen",
   "characters": [
@@ -81,6 +81,29 @@
       "input": "assets/characters/dai-er/戴而.png",
       "output": "assets/characters/dai-er/identity-square-v1.png",
       "prompt": "assets/characters/dai-er/identity-square-v1.prompt.txt"
+    },
+    {
+      "id": "deng-yuhang",
+      "name": "邓宇航",
+      "input": "assets/characters/deng-yuhang/邓宇航.jpg",
+      "output": "assets/characters/deng-yuhang/identity-square-v1.png",
+      "prompt": "assets/characters/deng-yuhang/identity-square-v1.prompt.txt"
+    },
+    {
+      "id": "chen-zuhan",
+      "name": "陈祖涵",
+      "input": "assets/characters/chen-zuhan/identity-square-v2.png",
+      "output": "assets/characters/chen-zuhan/identity-square-v3.png",
+      "prompt": "assets/characters/chen-zuhan/identity-square-v3.prompt.txt",
+      "original": "assets/characters/chen-zuhan/陈祖涵.jpg",
+      "repair_prompt": "assets/characters/chen-zuhan/identity-square-v3.repair.prompt.txt"
+    },
+    {
+      "id": "wu-zixuan",
+      "name": "吴子轩",
+      "input": "assets/characters/wu-zixuan/吴子轩.jpg",
+      "output": "assets/characters/wu-zixuan/identity-square-v1.png",
+      "prompt": "assets/characters/wu-zixuan/identity-square-v1.prompt.txt"
     }
   ],
   "additional_changes": {
@@ -89,5 +112,10 @@
     "multiview": "assets/characters/tu-tenghui/turnaround-v2.png",
     "prompt": "assets/characters/tu-tenghui/turnaround-v2.prompt.txt"
   },
-  "originals_preserved": true
+  "originals_preserved": true,
+  "prior_request": {
+    "date": "2026-10-27",
+    "version": "3.0.0",
+    "request": "全部单张原图标准化为白底、去水印、1:1；单图各自充满画面，保持自身比例，多人生成时按参考身高安排；涂腾辉全身，身型参考彭鹏，不要太瘦。"
+  }
 }

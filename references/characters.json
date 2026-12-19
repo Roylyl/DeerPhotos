@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "identity_source": "用户在 2026-09-24 提供的本名和别名对应表",
+  "identity_source": "用户于2026-09-24提供本名及别名对应表，后续按用户指定补充，最近更新于2026-12-19。",
   "visual_status": "all_bound",
   "people": [
     {
@@ -786,16 +786,222 @@
         "preferred_full_body_reference": "assets/characters/dai-er/turnaround-v1.png",
         "preferred_identity_reference": "assets/characters/dai-er/identity-square-v1.png"
       }
+    },
+    {
+      "id": "deng-yuhang",
+      "canonical_name": "邓宇航",
+      "aliases": [
+        "逼养的",
+        "比样的",
+        "BYD",
+        "逼别",
+        "比样的机器人",
+        "逼养的机器人",
+        "机器人",
+        "BYD机器人"
+      ],
+      "readme_aliases": [
+        "比样的",
+        "BYD",
+        "逼别",
+        "比样的机器人",
+        "机器人",
+        "BYD机器人"
+      ],
+      "visual": {
+        "status": "bound",
+        "references": [
+          {
+            "path": "assets/characters/deng-yuhang/邓宇航.jpg",
+            "role": "original_identity_reference",
+            "source": "用户于2026-12-19提供的第1张角色图",
+            "mapping_basis": "用户明确指定图1对应邓宇航，并提供别名与身高设定。"
+          },
+          {
+            "path": "assets/characters/deng-yuhang/turnaround-v1.png",
+            "role": "standardized_multiview_reference",
+            "source": "assets/characters/deng-yuhang/identity-square-v1.png",
+            "created_at": "2026-12-19",
+            "generation_tool": "image_gen",
+            "prompt_path": "assets/characters/deng-yuhang/turnaround-v1.prompt.txt",
+            "layout": "single_row_four_views",
+            "view_order": [
+              "front",
+              "profile_facing_screen_left",
+              "profile_facing_screen_right",
+              "back"
+            ],
+            "background": "white",
+            "framing": "full_body",
+            "mapping_basis": "从白底单人标准图生成，同一角色依次展示正面、朝左侧面、朝右侧面及背面。",
+            "detail_policy": "自然站姿，保留眼镜、机械手臂、项链与服装。侧背面为生成补全，细节冲突时以原图为准。"
+          },
+          {
+            "path": "assets/characters/deng-yuhang/identity-square-v1.png",
+            "role": "standardized_identity_reference",
+            "source": "assets/characters/deng-yuhang/邓宇航.jpg",
+            "created_at": "2026-12-19",
+            "generation_tool": "image_gen",
+            "prompt_path": "assets/characters/deng-yuhang/identity-square-v1.prompt.txt",
+            "background": "white",
+            "aspect_ratio": "1:1",
+            "framing": "full_body",
+            "mapping_basis": "原图经白底去水印处理，保留角色、姿势及道具，原文件另存。"
+          }
+        ],
+        "appearance": "修长的银黑色人形机器人，黑色短发顶部蓬松分缕、两侧剃短。脸部是棱角分明的银色金属面甲，戴银色大框眼镜，镜片后双眼发出冷白光。颈部、双臂与双手露出黑银机械结构。",
+        "identity_invariants": [
+          "银色机械面甲、冷白发光眼和大框眼镜，不换成真人面孔",
+          "顶部蓬松、两侧剃短的黑发",
+          "黑色机械颈、裸露的金属关节与分节机械手指"
+        ],
+        "default_outfit_and_props": "纯白圆领短袖T恤、银色链条与环形吊坠、黑色长裤、黑色系带低帮运动鞋。",
+        "adaptation_rule": "保留黑白明暗、金属反光和机械关节。换装时保持眼镜和面甲。群体称呼中的机器人指邓宇航，通用机器、扫地机器人或BYD品牌语境不添加成员。",
+        "reference_height_cm": 170,
+        "height_usage": "用户指定站立参考身高170cm，从鞋底至头顶衡量。",
+        "preferred_full_body_reference": "assets/characters/deng-yuhang/turnaround-v1.png",
+        "preferred_identity_reference": "assets/characters/deng-yuhang/identity-square-v1.png"
+      }
+    },
+    {
+      "id": "chen-zuhan",
+      "canonical_name": "陈祖涵",
+      "aliases": [
+        "钓鱼佬",
+        "钓别",
+        "钓",
+        "狗鱼佬",
+        "勾鱼佬"
+      ],
+      "visual": {
+        "status": "bound",
+        "references": [
+          {
+            "path": "assets/characters/chen-zuhan/陈祖涵.jpg",
+            "role": "original_identity_reference",
+            "source": "用户于2026-12-19提供的第2张角色图",
+            "mapping_basis": "用户明确指定图2对应陈祖涵，并提供别名与身高设定。"
+          },
+          {
+            "path": "assets/characters/chen-zuhan/turnaround-v3.png",
+            "role": "standardized_multiview_reference",
+            "source": "assets/characters/chen-zuhan/turnaround-v2.png",
+            "created_at": "2026-12-19",
+            "generation_tool": "image_gen",
+            "prompt_path": "assets/characters/chen-zuhan/turnaround-v3.prompt.txt",
+            "layout": "single_row_four_views",
+            "view_order": [
+              "front",
+              "profile_facing_screen_left",
+              "profile_facing_screen_right",
+              "back"
+            ],
+            "background": "white",
+            "framing": "full_body",
+            "mapping_basis": "在站姿四视图上参照新版单人标准图补全鱼钩和咬钩的小鱼。正面、朝左侧面、朝右侧面及背面都为同一角色。",
+            "detail_policy": "以站姿v3为准，背部和侧面是生成补全。刺绣只在左胸口袋，其他角度按透视遮挡。每个视角一根钓竿、一条咬钩的小蓝鱼，提篮见单人标准图。",
+            "identity_reference": "assets/characters/chen-zuhan/identity-square-v3.png"
+          },
+          {
+            "path": "assets/characters/chen-zuhan/identity-square-v3.png",
+            "role": "standardized_identity_reference",
+            "source": "assets/characters/chen-zuhan/identity-square-v2.png",
+            "created_at": "2026-12-19",
+            "generation_tool": "image_gen",
+            "prompt_path": "assets/characters/chen-zuhan/identity-square-v3.prompt.txt",
+            "background": "white",
+            "aspect_ratio": "1:1",
+            "framing": "full_body",
+            "mapping_basis": "用户指定新造型。沿用站姿和左胸小鱼刺绣，小蓝鱼由地面改为悬在鱼线末端，鱼嘴咬住弯钩。",
+            "repair_prompt_path": "assets/characters/chen-zuhan/identity-square-v3.repair.prompt.txt"
+          }
+        ],
+        "appearance": "黏土质感的结实卡通钓鱼人。方长的头部边缘圆润，短黑发呈小尖簇，浓眉向眉心压低，半睁眼，圆耳朵，小圆嘴微张。",
+        "identity_invariants": [
+          "短刺状黑发、方长圆角头和圆耳朵",
+          "粗斜眉、半睁眼和小圆O形嘴",
+          "厚实短壮的黏土卡通体型"
+        ],
+        "default_outfit_and_props": "蓝灰色翻领拉链外套，内搭灰衫，黑色及膝短裤和深灰高筒雨靴。左胸口袋绣着蓝背、奶白肚、橙尾的小鱼和两颗气泡。默认站立，右手握带卷线轮的木色钓竿，左手竖拇指。一条小蓝鱼仰头咬住鱼线末端的弯钩，尾巴朝下悬在空中。单人标准图的地上有棕色提篮。",
+        "adaptation_rule": "默认使用v3站姿，保留外套左胸小鱼刺绣。钓具、提篮和手势按场景选用。保留默认钓竿时让小蓝鱼咬钩，地面不再放鱼。刺绣与小蓝鱼均不计入成员人数。坐姿、石凳及旧版地面小鱼只作历史参考。",
+        "reference_height_cm": 165,
+        "height_usage": "用户指定站立参考身高165cm。多人场景结合镜头远近和姿态安排。",
+        "preferred_full_body_reference": "assets/characters/chen-zuhan/turnaround-v3.png",
+        "preferred_identity_reference": "assets/characters/chen-zuhan/identity-square-v3.png"
+      }
+    },
+    {
+      "id": "wu-zixuan",
+      "canonical_name": "吴子轩",
+      "aliases": [
+        "轩轩宝宝",
+        "xxbb",
+        "轩宝"
+      ],
+      "visual": {
+        "status": "bound",
+        "references": [
+          {
+            "path": "assets/characters/wu-zixuan/吴子轩.jpg",
+            "role": "original_identity_reference",
+            "source": "用户于2026-12-19提供的第3张角色图",
+            "mapping_basis": "用户明确指定图3对应吴子轩，并提供别名与身高设定。"
+          },
+          {
+            "path": "assets/characters/wu-zixuan/turnaround-v1.png",
+            "role": "standardized_multiview_reference",
+            "source": "assets/characters/wu-zixuan/identity-square-v1.png",
+            "created_at": "2026-12-19",
+            "generation_tool": "image_gen",
+            "prompt_path": "assets/characters/wu-zixuan/turnaround-v1.prompt.txt",
+            "layout": "single_row_four_views",
+            "view_order": [
+              "front",
+              "profile_facing_screen_left",
+              "profile_facing_screen_right",
+              "back"
+            ],
+            "background": "white",
+            "framing": "full_body",
+            "mapping_basis": "从白底单人标准图生成，同一角色依次展示正面、朝左侧面、朝右侧面及背面。",
+            "detail_policy": "宝宝与整辆学步车一起转动，车座和靠背可自然遮住身体。侧背面为生成补全，细节冲突时以原图为准。"
+          },
+          {
+            "path": "assets/characters/wu-zixuan/identity-square-v1.png",
+            "role": "standardized_identity_reference",
+            "source": "assets/characters/wu-zixuan/吴子轩.jpg",
+            "created_at": "2026-12-19",
+            "generation_tool": "image_gen",
+            "prompt_path": "assets/characters/wu-zixuan/identity-square-v1.prompt.txt",
+            "background": "white",
+            "aspect_ratio": "1:1",
+            "framing": "full_body",
+            "mapping_basis": "原图经白底去水印处理，保留角色、姿势及道具，原文件另存。"
+          }
+        ],
+        "appearance": "圆脸的3D卡通宝宝，蓬松的黑色卷发，黑色粗框圆眼镜，惺忪的大眼睛和粉红脸颊，嘴里含浅灰白色圆环奶嘴。手脚圆润，坐在米白色带轮学步车里。",
+        "identity_invariants": [
+          "蓬松黑卷发、黑色粗框圆眼镜和圆润的粉脸颊",
+          "浅灰白色圆环奶嘴",
+          "宝宝的头身比例与短圆四肢，不拉长成成人体型"
+        ],
+        "default_outfit_and_props": "黑色圆领短袖T恤、白色纸尿裤，赤足。双手搭在米白学步车的弧形扶手上，双脚放在底板上。",
+        "adaptation_rule": "默认保留学步车、眼镜和奶嘴。按场景改变坐姿或离开学步车时，仍保留原有宝宝体型和比例。",
+        "reference_height_cm": null,
+        "height_usage": "按用户要求不设身高。用宝宝与学步车的相对大小安排远近和比例，不套用成人身高。",
+        "preferred_full_body_reference": "assets/characters/wu-zixuan/turnaround-v1.png",
+        "preferred_identity_reference": "assets/characters/wu-zixuan/identity-square-v1.png"
+      }
     }
   ],
   "reference_binding_date": "2026-09-24",
-  "standardized_reference_date": "2026-10-27",
+  "standardized_reference_date": "2026-12-19",
   "group_scale_policy": {
     "height_unit": "cm",
     "measurement": "sole_to_head_crown_excluding_antlers",
-    "source": "原10位成员身高由用户在2026-10-20指定；戴而185cm于2026-10-27补充",
-    "same_depth_ratio": "185:180:175:160",
-    "reference_sheet_scale": "每张单人参考板独立构图，不用板上的像素高度比较不同人物；多人图按reference_height_cm和透视重新安排。"
+    "source": "原10位成员的身高由用户于2026-10-20指定，戴而于2026-10-27补充。2026-12-19指定邓宇航170cm、陈祖涵165cm，吴子轩不设身高。",
+    "same_depth_ratio": "185:180:175:170:165:160",
+    "reference_sheet_scale": "各图独立构图，不按像素高度比较。多人图按已设定的站立参考身高、姿态与透视安排。身高为null时沿用该角色与周围物件的比例。"
   },
-  "standardized_identity_date": "2026-10-27"
+  "standardized_identity_date": "2026-12-19"
 }

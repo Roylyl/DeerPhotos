@@ -1,0 +1,19 @@
+{
+  "request": "将3位新角色的原图处理成纯色背景、去水印，再制作各个视图。",
+  "person": {
+    "id": "wu-zixuan",
+    "canonical_name": "吴子轩",
+    "reference_height_cm": null
+  },
+  "original": "吴子轩.jpg",
+  "identity": "identity-square-v1.png",
+  "identity_prompt": "identity-square-v1.prompt.txt",
+  "reference": "identity-square-v1.png",
+  "output": "turnaround-v1.png",
+  "prompt": "turnaround-v1.prompt.txt",
+  "version": "4.0.0",
+  "generated_at": "2026-12-19",
+  "source": "AI生成",
+  "tool": "image_gen",
+  "notes": "宝宝与整辆学步车一起转动，车座和靠背可自然遮住身体。角度顺序为正面、朝左侧面、朝右侧面、背面。原图未显示的细节由模型补全。"
+}
