@@ -1,63 +1,62 @@
 <p align="center">
-  <img src="assets/icon.jpg" width="128" alt="鹿图DeerPhotos鹿头图标">
+  <a href="https://skill.urdeer.top/DeerPhotos"><img src="assets/icon.jpg" width="112" alt="鹿图DeerPhotos鹿头图标"></a>
 </p>
 
 <h1 align="center">鹿图DeerPhotos</h1>
 
-<p align="center">说出朋友的昵称和想拍的场景，生成一张属于你们的AI合照。</p>
+<p align="center">用本名或昵称叫上鹿群的朋友，在Codex里为他们拍一张AI合照。</p>
 
 <p align="center">
-  <a href="VERSION"><img src="https://img.shields.io/badge/version-4.0.0-276749?style=flat-square" alt="版本4.0.0"></a>
-  <a href="SKILL.md"><img src="https://img.shields.io/badge/type-Agent_Skill-333333?style=flat-square" alt="Agent Skill"></a>
+  <a href="https://github.com/Deer603/DeerPhotos/releases/latest"><img src="https://img.shields.io/github/v/release/Deer603/DeerPhotos?style=flat-square&amp;display_name=tag&amp;color=276749" alt="最新发行版"></a>
+  <a href="SKILL.md"><img src="https://img.shields.io/badge/Codex-Skill-333333?style=flat-square" alt="Codex技能"></a>
   <a href="#快速开始"><img src="https://img.shields.io/badge/tool-image__gen-555555?style=flat-square" alt="内置生图工具image_gen"></a>
   <a href="#角色参考"><img src="https://img.shields.io/badge/characters-14-276749?style=flat-square" alt="14位固定角色"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-333333?style=flat-square" alt="MIT许可证"></a>
-  <a href="https://github.com/Roylyl/DeerPhotos/stargazers"><img src="https://img.shields.io/github/stars/Roylyl/DeerPhotos?style=flat-square&amp;color=555555" alt="GitHub Stars"></a>
+  <a href="https://github.com/Deer603/DeerPhotos/stargazers"><img src="https://img.shields.io/github/stars/Deer603/DeerPhotos?style=flat-square&amp;color=555555" alt="GitHub Stars"></a>
 </p>
 
 <p align="center">
+  <a href="https://skill.urdeer.top/DeerPhotos">鹿图官网</a> ·
+  <a href="https://github.com/Deer603/DeerPhotos/releases/latest">下载鹿图</a> ·
   <a href="#快速开始">快速开始</a> ·
   <a href="#主要功能">主要功能</a> ·
   <a href="#场景示例">场景示例</a> ·
   <a href="#角色参考">角色参考</a> ·
-  <a href="#维护人物档案">维护人物档案</a> ·
-  <a href="https://github.com/Roylyl/DeerPhotos/releases">发行版本</a>
+  <a href="#维护人物档案">维护人物档案</a>
 </p>
 
-鹿图是适用于Codex等Agent环境的生图技能。每位朋友都有固定形象，叫本名或昵称都可以。先说“毛毛和企鹅去吃宵夜”，再说“还是他们，换到海边”，就能让同一对角色出现在两个场景里。
+鹿图为[14位鹿群成员](#角色参考)准备了单人标准图和全身四视图，能识别99个别名。说一句“毛毛和企鹅去吃宵夜”，再接一句“还是他们，换到海边”，鹿图就会沿用两人的形象，换个地方再拍一张。
 
-[4.0.0](VERSION)新增邓宇航、陈祖涵和吴子轩，共收录[14位成员、99个别名](#角色参考)。每位成员都配有白底单人标准图和全身四视图。
-
-<table align="center">
-  <tr>
-    <td align="center"><a href="assets/characters/deng-yuhang/identity-square-v1.png"><img src="assets/characters/deng-yuhang/identity-square-v1.png" width="236" alt="邓宇航，戴大框眼镜的银黑色机器人"></a><br>邓宇航·170cm<br><a href="assets/characters/deng-yuhang/turnaround-v1.png">查看四视图</a></td>
-    <td align="center"><a href="assets/characters/chen-zuhan/identity-square-v3.png"><img src="assets/characters/chen-zuhan/identity-square-v3.png" width="236" alt="陈祖涵，穿小鱼刺绣外套，手持钓竿，小蓝鱼咬钩悬空"></a><br>陈祖涵·165cm<br><a href="assets/characters/chen-zuhan/turnaround-v3.png">查看四视图</a></td>
-    <td align="center"><a href="assets/characters/wu-zixuan/identity-square-v1.png"><img src="assets/characters/wu-zixuan/identity-square-v1.png" width="236" alt="吴子轩，戴黑框圆眼镜、含着奶嘴坐在学步车里的卷发宝宝"></a><br>吴子轩·不设身高<br><a href="assets/characters/wu-zixuan/turnaround-v1.png">查看四视图</a></td>
-  </tr>
-</table>
+<p align="center"><img src="https://skill.urdeer.top/assets/deerphotos-campus.webp" width="920" alt="鹿群14位成员在湖南鹿业大学校门口合影"></p>
 
 ## 快速开始
 
-以下以Codex为例。运行鹿图需要Agent能读取本地文件、查看图片并调用生图工具。鹿图优先使用内置`image_gen`。
+鹿图需要能读取本地文件、查看参考图并调用生图工具的环境。它优先使用内置的`image_gen`。如果当前环境没有生图工具，鹿图会给出提示词和所需的参考图清单。
 
-1. 从[发行页](https://github.com/Roylyl/DeerPhotos/releases)下载所需版本的源码压缩包，或[下载main分支源码](https://github.com/Roylyl/DeerPhotos/archive/refs/heads/main.zip)。
-2. 解压后，将包含`SKILL.md`的整个文件夹改名为`DeerPhotos`，放入`~/.codex/skills/`。如果设置了`CODEX_HOME`，则放入`$CODEX_HOME/skills/`。
-3. 确认`DeerPhotos/`下能直接看到`SKILL.md`、`assets/`和`references/`。在Codex会话中输入以下内容。
+### 直接发给Codex
+
+打开能访问GitHub并支持生图的Codex会话，复制下面这段提示词，就可以试拍上面的全员合照。
 
 ```text
-$deerphotos
-傍晚的湖边，BYD和轩宝看着钓鱼佬收竿，三个人都要入镜。
-小蓝鱼咬住鱼钩，轩宝坐在学步车里。横着拍，像朋友用手机随手拍的。
+使用GitHub上的Deer603/DeerPhotos skill画一张鹿群14位成员的横版合照。
+
+大家在湖南农业大学校门口合影，把校门上的字改为“湖南鹿业大学”。前后排各7位，轩宝坐在前排中央的学步车里，钓鱼佬拿着钓竿，小蓝鱼咬着鱼钩悬在半空。每个人都要露出脸，校名要清晰完整。
 ```
 
-这张合照里，邓宇航和吴子轩在看陈祖涵收竿。鹿图会随照片保存场景记录，方便回看出场名单、参考图和提示词。要把照片存到指定文件夹，可以在请求里写明路径。
+想换个场景，保留开头的“使用GitHub上的Deer603/DeerPhotos skill画”，再写下人物、地点和动作。也可以接着说“保留这14位成员和校门，给大家戴上学士帽，别挡住鹿角”。
 
-临时使用时，也可以直接把解压后的[SKILL.md](SKILL.md)路径交给Agent，并保留完整目录。环境缺少生图工具时，鹿图会给出提示词和参考图清单。
+### 在Codex里安装
+
+1. 打开[最新发行版](https://github.com/Deer603/DeerPhotos/releases/latest)，下载`Source code (zip)`并解压。也可以直接[下载main分支源码](https://github.com/Deer603/DeerPhotos/archive/refs/heads/main.zip)。
+2. 找到直接包含`SKILL.md`的文件夹，改名为`DeerPhotos`，将整个文件夹放入`~/.codex/skills/`。如果已设置`CODEX_HOME`，则放入`$CODEX_HOME/skills/`。
+3. 确认`DeerPhotos/`下的`SKILL.md`与`assets/`、`references/`在同一层。打开Codex新会话，输入`$deerphotos`调用鹿图。
+
+安装后，直接输入`$deerphotos`并写下场景即可。例如“$deerphotos给鹿群全员拍一张海边日落合照”。
 
 <details>
-<summary>版本检查与本地备份</summary>
+<summary>版本更新与本地备份</summary>
 
-每次生成或修改照片前，鹿图都会检查[main分支](https://github.com/Roylyl/DeerPhotos/tree/main)的版本和提交。有更新时会尝试安装，并备份旧副本。联网检查或下载失败时，继续使用本地可用版本。Git工作区有未提交的改动时会跳过自动更新。
+每次生成或修改照片前，鹿图会检查[main分支](https://github.com/Deer603/DeerPhotos/tree/main)的版本和提交。有更新时会尝试安装，并备份旧副本。联网检查或下载失败时，继续使用本地可用版本。Git工作区有未提交的改动时会跳过自动更新。
 
 如果自行维护人物档案，请另存自定义内容。新版安装不会自动合并旧副本里的修改。详见[更新与恢复规则](references/updates.md)。
 
@@ -65,14 +64,14 @@ $deerphotos
 
 ## 主要功能
 
-- 用本名或昵称指定角色。同一人的多个称呼合并为一位，动物和卡通角色保留各自的外形。
+- 用本名或昵称点名。同一人的多个称呼会合并为一位，动物和卡通角色保留各自的外形。
 - 按动作选择参考角度。单人图提供面部与服饰细节，四视图帮助安排转身、侧身和背影。
-- 安排多人合照时，结合参考身高、坐姿、地面高低和镜头远近调整比例。
-- 分清谁在镜头里、谁在拍照、谁被排除。说“只换背景”时，沿用已确认的人物和动作。
+- 安排多人合照时，结合参考身高、坐姿、地面高低和镜头远近调整比例。可以指定谁拿相机、谁站前排、谁不入镜。
+- 在同一段对话里换背景、调整动作或增减人物。照片会附带场景记录，方便回看出场名单、参考图和提示词。可在请求中指定保存目录。
 
 ## 场景示例
 
-接着上面的湖边合照，可以在同一会话里逐条修改。
+从最初的湖边合照开始，试着在同一段对话里依次提出这3个要求。
 
 | 继续说 | 画面变化 |
 | --- | --- |
@@ -95,7 +94,7 @@ $deerphotos
 
 ## 角色参考
 
-点击本名可查看1:1白底无水印单人图。每张四视图从左到右依次展示正面、朝左侧面、朝右侧面和背面。下表列出常用称呼，英文别名不区分大小写。
+点击本名可查看正方形白底无水印单人图。每张四视图从左到右依次展示正面、朝左侧面、朝右侧面和背面。下表列出常用称呼，英文别名不区分大小写。
 
 | 本名 | 常用别名 | 参考身高 | 多角度参考 |
 | --- | --- | --- | --- |
@@ -184,7 +183,7 @@ $deerphotos
 
 </details>
 
-原图未展示的侧面和背面由AI补全。部分角色的默认造型会随设定更新。例如，陈祖涵的原图是坐姿，当前标准图中他站着持竿，左胸口袋绣着小鱼。原图、四视图和提示词见[多角度参考与身高](references/standardized-views.md)。
+[V4.0.0](https://github.com/Deer603/DeerPhotos/releases/tag/V4.0.0)新增邓宇航、陈祖涵和吴子轩。原图未展示的侧面和背面由AI补全。部分角色的默认造型会随设定更新。例如，陈祖涵的原图是坐姿，当前标准图中他站着持竿，左胸口袋绣着小鱼。原图、四视图和提示词见[多角度参考与身高](references/standardized-views.md)。
 
 ## 维护人物档案
 
