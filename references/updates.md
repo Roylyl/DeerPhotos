@@ -1,19 +1,19 @@
 # 运行前更新
 
-由Agent在每次生图或改图请求开始时访问[GitHub官网项目](https://github.com/Roylyl/DeerPhotos)，比较本地安装与`main`最新源码，有更新时尝试安装；检查或更新失败则继续使用本地可用版本生成。更新不依赖特定操作系统、Python命令或固定脚本返回值。
+由Agent在每次生图或改图请求开始时访问[GitHub官网项目](https://github.com/Deer603/DeerPhotos)，比较本地安装与`main`最新源码，有更新时尝试安装；检查或更新失败则继续使用本地可用版本生成。更新不依赖特定操作系统、Python命令或固定脚本返回值。
 
 ## 查询与比较
 
-1. 打开[main分支](https://github.com/Roylyl/DeerPhotos/tree/main)，取得最新提交的完整标识。
-2. 读取该提交下的`VERSION`，使用官网文件页或官方Raw地址。文件地址为`https://raw.githubusercontent.com/Roylyl/DeerPhotos/<commit>/VERSION`，将`<commit>`替换为刚查得的真实提交标识。
-3. 读取本地`VERSION`和`.deerphotos-update.json`。安装记录中的`repository`应为`Roylyl/DeerPhotos`，`version`和`commit`应与本次远端查询相符，本地版本也必须一致。
+1. 打开[main分支](https://github.com/Deer603/DeerPhotos/tree/main)，取得最新提交的完整标识。
+2. 读取该提交下的`VERSION`，使用官网文件页或官方Raw地址。文件地址为`https://raw.githubusercontent.com/Deer603/DeerPhotos/<commit>/VERSION`，将`<commit>`替换为刚查得的真实提交标识。
+3. 读取本地`VERSION`和`.deerphotos-update.json`。安装记录中的`repository`应为`Deer603/DeerPhotos`，`version`和`commit`应与本次远端查询相符，本地版本也必须一致。
 4. 比较版本号的三个数字部分。本地低于远端、提交不同或没有可靠安装记录时，下载安装最新源码。相同版本也可能有源码更新；不能只比较版本号。已匹配的安装仍应确认技能入口、人物档案及引用图片存在，缺失时重新安装。
 
-每次都要联网查询，安装记录不能代替官网检查。官网页面暂时无法读取时，可使用GitHub官方API的`repos/Roylyl/DeerPhotos/commits/main`取得提交，再读取固定提交的版本文件。无法取得可靠信息时结束本次更新尝试，继续使用本地版本，不能猜测远端版本。远端缺少版本文件、版本格式异常或本地版本高于远端时，说明实际情况，不自动降级。
+每次都要联网查询，安装记录不能代替官网检查。官网页面暂时无法读取时，可使用GitHub官方API的`repos/Deer603/DeerPhotos/commits/main`取得提交，再读取固定提交的版本文件。无法取得可靠信息时结束本次更新尝试，继续使用本地版本，不能猜测远端版本。远端缺少版本文件、版本格式异常或本地版本高于远端时，说明实际情况，不自动降级。
 
 ## 下载与安装
 
-从`https://github.com/Roylyl/DeerPhotos/archive/<commit>.zip`下载刚查得提交的完整源码，也可使用官方`https://codeload.github.com/Roylyl/DeerPhotos/zip/<commit>`地址。不要下载检查后可能变化的分支压缩包，不使用第三方镜像。提交标识用于指定源码，不要求计算文件哈希。
+从`https://github.com/Deer603/DeerPhotos/archive/<commit>.zip`下载刚查得提交的完整源码，也可使用官方`https://codeload.github.com/Deer603/DeerPhotos/zip/<commit>`地址。不要下载检查后可能变化的分支压缩包，不使用第三方镜像。提交标识用于指定源码，不要求计算文件哈希。
 
 Agent按当前系统选择可用工具。Windows可使用PowerShell的`Invoke-WebRequest`和`Expand-Archive`；macOS可使用`curl -fL`和`unzip`，也可使用环境提供的下载与文件工具。路径包含空格或中文时正确引用，不照搬其他系统的路径、shell语法或`python3`命令。工具出错时保留并读取标准错误；根据具体错误更换可用工具，不盲目重复。
 
@@ -36,6 +36,6 @@ Agent按当前系统选择可用工具。Windows可使用PowerShell的`Invoke-We
 
 检查或更新失败不阻止生图。不反复重试、不要求用户先排查环境，保留或恢复本地可用副本，继续完成当前生成或编辑请求。Python不可用、网络错误、下载失败、权限不足、文件占用，以及旧脚本的非零退出码或`blocked`输出，都只表示本次更新没有完成。
 
-交付结果时附上一句：“本次更新未完成，已使用本地版本生成。请前往[GitHub项目](https://github.com/Roylyl/DeerPhotos)下载并更新最新版Skill。”如果实际没有生成成功，不得使用“已生成”的表述；按实际结果说明，并保留更新链接。
+交付结果时附上一句：“本次更新未完成，已使用本地版本生成。请前往[GitHub项目](https://github.com/Deer603/DeerPhotos)下载并更新最新版Skill。”如果实际没有生成成功，不得使用“已生成”的表述；按实际结果说明，并保留更新链接。
 
 不伪造版本检查或安装记录。仅当本地及备份中的必要参考资源均不可用，或生图工具本身不可用时，说明实际缺失项。更新成功不依赖`status: ready`字符串。仓库中的`ensure_latest.py`仅作为旧版辅助工具保留，不是当前Skill的必经入口，其旧版停止要求不覆盖本节规则。

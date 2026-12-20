@@ -18,7 +18,7 @@ import uuid
 import zipfile
 
 
-REPOSITORY = "Roylyl/DeerPhotos"
+REPOSITORY = "Deer603/DeerPhotos"
 BRANCH = "main"
 GIT_URL = "https://github.com/" + REPOSITORY + ".git"
 STATE_FILE = ".deerphotos-update.json"
@@ -171,6 +171,7 @@ def state_matches(root, latest):
         return False
     return (
         state.get("repository") == REPOSITORY
+        and state.get("branch") == BRANCH
         and state.get("commit") == latest["commit"]
         and state.get("version") == latest["version"]
         and read_version(root) == latest["version"]
@@ -209,6 +210,7 @@ def update_installation(root, latest):
         state = {
             "repository": REPOSITORY, "branch": BRANCH,
             "commit": latest["commit"], "version": latest["version"],
+            "checked_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
         }
         (staged / STATE_FILE).write_text(
             json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"

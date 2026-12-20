@@ -56,6 +56,8 @@
 <details>
 <summary>版本更新与本地备份</summary>
 
+从[V4.0.1](https://github.com/Deer603/DeerPhotos/releases/tag/V4.0.1)起，鹿图从[Deer603/DeerPhotos](https://github.com/Deer603/DeerPhotos)检查并下载更新。如果旧版仍指向原仓库，请先备份本地修改，按上面的安装步骤手动更新一次，再打开新的Codex会话。
+
 每次生成或修改照片前，鹿图会检查[main分支](https://github.com/Deer603/DeerPhotos/tree/main)的版本和提交。有更新时会尝试安装，并备份旧副本。联网检查或下载失败时，继续使用本地可用版本。Git工作区有未提交的改动时会跳过自动更新。
 
 如果自行维护人物档案，请另存自定义内容。新版安装不会自动合并旧副本里的修改。详见[更新与恢复规则](references/updates.md)。
@@ -200,4 +202,4 @@
 
 ## 许可
 
-鹿图DeerPhotos采用[MIT许可证](LICENSE)，版权所有©2026 Roylyl。
+鹿图DeerPhotos采用[MIT许可证](LICENSE)，版权所有©2026 [urdeer.top](https://urdeer.top/)。

@@ -44,6 +44,39 @@ class UpdateGateTests(unittest.TestCase):
         (self.root / "VERSION").write_text("2.0.0\n")
         (self.root / "my-scene.txt").write_text("keep this user content")
 
+    def test_all_update_urls_use_deer603_and_the_checked_commit(self):
+        commit = LATEST["commit"]
+        responses = [
+            io.BytesIO(json.dumps({"sha": commit}).encode()),
+            io.BytesIO(LATEST["version"].encode()),
+            io.BytesIO(b"archive"),
+        ]
+        with patch.object(updater, "request", side_effect=responses) as get:
+            latest = updater.latest_snapshot()
+            updater.download_package(latest["commit"], self.root / "package.zip")
+        self.assertEqual(latest, LATEST)
+        self.assertEqual([args[0][0] for args in get.call_args_list], [
+            "https://api.github.com/repos/Deer603/DeerPhotos/commits/main",
+            f"https://raw.githubusercontent.com/Deer603/DeerPhotos/{commit}/VERSION",
+            f"https://codeload.github.com/Deer603/DeerPhotos/zip/{commit}",
+        ])
+        self.assertEqual(updater.GIT_URL, "https://github.com/Deer603/DeerPhotos.git")
+
+    def test_switch_source_even_when_version_and_commit_match(self):
+        (self.root / "VERSION").write_text(LATEST["version"])
+        state_file = self.root / updater.STATE_FILE
+        for repo, branch in [("old-owner/DeerPhotos", "main"), ("Deer603/DeerPhotos", "old")]:
+            with self.subTest(repo=repo, branch=branch):
+                state_file.write_text(json.dumps({**LATEST, "repository": repo, "branch": branch}))
+                with patch.object(updater, "download_package", side_effect=lambda _, dest: package(dest)) as download:
+                    result = updater.update_installation(self.root, LATEST)
+                self.assertTrue(result["updated"])
+                download.assert_called_once()
+                state = json.loads(state_file.read_text())
+                self.assertEqual(state["repository"], "Deer603/DeerPhotos")
+                self.assertEqual(state["branch"], "main")
+                self.assertTrue(state["checked_at"])
+
     def test_offline_is_blocked_even_with_previous_state(self):
         (self.root / updater.STATE_FILE).write_text(json.dumps({
             **LATEST, "repository": updater.REPOSITORY,
